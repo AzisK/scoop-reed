@@ -1,0 +1,20 @@
+{
+  "version": "0.1.0",
+  "description": "A CLI that reads text aloud using piper-tts",
+  "homepage": "https://github.com/AzisK/Reed",
+  "license": "Apache-2.0",
+  "depends": "python",
+  "installer": {
+    "script": "pip install reedy==$version"
+  },
+  "uninstaller": {
+    "script": "pip uninstall -y reedy"
+  },
+  "bin": [],
+  "checkver": {
+    "github": "https://github.com/AzisK/Reed"
+  },
+  "autoupdate": {
+    "url": "https://pypi.org/project/reedy/$version/"
+  }
+}
